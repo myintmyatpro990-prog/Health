@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="wel-title">
+  <title id="wel-title">Holistic wellness journal, herbal tea, and botanical leaves illustration</title>
+  <defs>
+    <linearGradient id="wel-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F8F2"/>
+      <stop offset="100%" stop-color="#DCEEF0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wel-bg)"/>
+  <circle cx="640" cy="110" r="140" fill="#A8C7A0" opacity="0.26"/>
+  <!-- Open Wellness Journal -->
+  <rect x="135" y="120" width="330" height="255" rx="16" fill="#FFFFFF" stroke="#C7D8D6" stroke-width="3"/>
+  <line x1="300" y1="120" x2="300" y2="375" stroke="#DCEEF0" stroke-width="4"/>
+  <rect x="165" y="158" width="105" height="14" rx="7" fill="#164E50"/>
+  <rect x="165" y="190" width="100" height="10" rx="5" fill="#A8C7A0"/>
+  <rect x="165" y="214" width="90" height="10" rx="5" fill="#DCEEF0"/>
+  <rect x="165" y="238" width="105" height="10" rx="5" fill="#DCEEF0"/>
+  <rect x="330" y="158" width="105" height="14" rx="7" fill="#164E50"/>
+  <circle cx="382" cy="245" r="45" fill="#EAF2E7" stroke="#A8C7A0" stroke-width="4"/>
+  <path d="M364 245 L377 258 L402 230" fill="none" stroke="#164E50" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Herbal Tea Cup -->
+  <circle cx="585" cy="275" r="78" fill="#FFFFFF" stroke="#C7D8D6" stroke-width="3"/>
+  <circle cx="585" cy="275" r="56" fill="#164E50"/>
+  <circle cx="585" cy="275" r="44" fill="#A8C7A0" opacity="0.88"/>
+  <rect x="652" y="264" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#C7D8D6" stroke-width="3"/>
+  <!-- Botanical sprigs -->
+  <path d="M510 155 C540 120 578 122 590 150 C562 175 528 175 510 155 Z" fill="#A8C7A0"/>
+  <path d="M582 132 C618 108 652 124 646 156 C616 172 586 158 582 132 Z" fill="#164E50" opacity="0.85"/>
+</svg>

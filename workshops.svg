@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="wrk-title">
+  <title id="wrk-title">Community wellbeing and stress management workshop illustration</title>
+  <rect width="800" height="500" fill="#F7F8F2"/>
+  <rect x="40" y="40" width="720" height="420" rx="28" fill="#DCEEF0" opacity="0.6"/>
+  <!-- Presentation board -->
+  <rect x="240" y="80" width="320" height="190" rx="16" fill="#FFFFFF" stroke="#164E50" stroke-width="5"/>
+  <rect x="275" y="115" width="120" height="16" rx="8" fill="#164E50"/>
+  <rect x="275" y="148" width="230" height="12" rx="6" fill="#A8C7A0"/>
+  <rect x="275" y="174" width="190" height="12" rx="6" fill="#DCEEF0"/>
+  <circle cx="505" cy="190" r="32" fill="#A8C7A0"/>
+  <path d="M493 190 L503 200 L520 180" fill="none" stroke="#164E50" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Workshop circle participants -->
+  <circle cx="170" cy="310" r="22" fill="#164E50"/>
+  <path d="M128 395 C128 352 212 352 212 395 Z" fill="#164E50"/>
+  <circle cx="315" cy="322" r="22" fill="#1F686B"/>
+  <path d="M273 408 C273 365 357 365 357 408 Z" fill="#1F686B"/>
+  <circle cx="485" cy="322" r="22" fill="#1F686B"/>
+  <path d="M443 408 C443 365 527 365 527 408 Z" fill="#1F686B"/>
+  <circle cx="630" cy="310" r="22" fill="#164E50"/>
+  <path d="M588 395 C588 352 672 352 672 395 Z" fill="#164E50"/>
+  <ellipse cx="400" cy="415" rx="220" ry="22" fill="#A8C7A0" opacity="0.7"/>
+</svg>

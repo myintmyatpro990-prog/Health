@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="hc-title">
+  <title id="hc-title">Preventative health checks and blood pressure screening illustration</title>
+  <defs>
+    <linearGradient id="hc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCEEF0"/>
+      <stop offset="100%" stop-color="#F7F8F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#hc-bg)"/>
+  <circle cx="670" cy="110" r="130" fill="#A8C7A0" opacity="0.28"/>
+  <circle cx="130" cy="410" r="110" fill="#164E50" opacity="0.08"/>
+  <!-- Consultation card -->
+  <rect x="130" y="95" width="540" height="310" rx="24" fill="#FFFFFF" stroke="#C7D8D6" stroke-width="3"/>
+  <!-- Monitor panel -->
+  <rect x="175" y="140" width="245" height="220" rx="18" fill="#164E50"/>
+  <rect x="200" y="168" width="195" height="96" rx="12" fill="#DCEEF0"/>
+  <path d="M214 218 L244 218 L258 190 L276 244 L294 202 L308 218 L380 218" fill="none" stroke="#164E50" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="200" y="284" width="85" height="50" rx="10" fill="#A8C7A0"/>
+  <rect x="302" y="284" width="93" height="20" rx="8" fill="#DCEEF0" opacity="0.85"/>
+  <rect x="302" y="314" width="66" height="20" rx="8" fill="#A8C7A0" opacity="0.85"/>
+  <!-- Stethoscope & leaf motif -->
+  <path d="M495 160 C495 125 565 125 565 160 L565 215 C565 252 495 252 495 215 Z" fill="none" stroke="#164E50" stroke-width="10" stroke-linecap="round"/>
+  <path d="M530 245 L530 295 C530 330 580 335 595 305" fill="none" stroke="#164E50" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="603" cy="292" r="24" fill="#A8C7A0" stroke="#164E50" stroke-width="6"/>
+  <circle cx="603" cy="292" r="9" fill="#164E50"/>
+  <circle cx="495" cy="156" r="9" fill="#164E50"/>
+  <circle cx="565" cy="156" r="9" fill="#164E50"/>
+  <!-- Botanical accent -->
+  <path d="M610 140 C640 120 658 145 642 174 C625 190 600 175 610 140 Z" fill="#A8C7A0"/>
+  <path d="M460 335 L625 335" stroke="#DCEEF0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M460 358 L575 358" stroke="#A8C7A0" stroke-width="8" stroke-linecap="round"/>
+</svg>
